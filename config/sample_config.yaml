@@ -1,0 +1,18 @@
+api:
+  api_key: "${GEMINI_API_KEY}"
+  endpoint: "https://generativelanguage.googleapis.com"
+  model: "gemini-nano-banana-pro"
+  timeout_seconds: 60
+
+request:
+  prompt: "A futuristic city floating above the ocean at sunset, cinematic lighting"
+  resolution_level: "2K"
+  size:
+    width: 2048
+    height: 1152
+  image_count: 3
+
+output:
+  directory: "outputs"
+  filename_prefix: "nano_banana"
+  format: "png"

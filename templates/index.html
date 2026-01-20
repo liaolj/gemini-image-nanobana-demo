@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gemini Nano Banana Pro 测试面板</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Gemini Nano Banana Pro 文生图测试</h1>
+        <p>点击按钮测试与本地中转/代理 API 的通信是否正常。</p>
+      </header>
+
+      <section class="panel">
+        <h2>当前配置</h2>
+        <dl>
+          <div>
+            <dt>Prompt</dt>
+            <dd>{{ prompt }}</dd>
+          </div>
+          <div>
+            <dt>分辨率级别</dt>
+            <dd>{{ resolution or "未设置" }}</dd>
+          </div>
+          <div>
+            <dt>尺寸</dt>
+            <dd>{{ size.width }} × {{ size.height }}</dd>
+          </div>
+          <div>
+            <dt>数量</dt>
+            <dd>{{ image_count }}</dd>
+          </div>
+          <div>
+            <dt>格式</dt>
+            <dd>{{ output_format }}</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="panel">
+        <h2>连接测试</h2>
+        <button id="test-button" type="button">测试通信链接</button>
+        <p id="status" class="status">尚未测试</p>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
